@@ -1,0 +1,18 @@
+{
+    "title": "Wir sind Igniscor!",
+    "description": "Mithilfe von .NET MAUI und Flutter haben wir uns seit sieben Jahren auf die Entwicklung maßgeschneiderter, innovativer und plattformübergreifender Softwareentwicklungslösungen spezialisiert.\n\nUnsere Lösungen sind das Ergebnis des richtigen Teams und bewährter Prozesse. ",
+    "homePageTitle": "Heim",
+    "settingsPageTitle": "Einstellungen",
+    "chooseLanguageTitle": "🇩🇪 Sprache auswählen:",
+    "dateTitle": "📅 Datum:",
+    "currencyTitle": "💰 Währung:",
+    "timeTitle": "🕒 Zeit:",
+    "platformVersion": "📱Plattform: {platformVersion}",
+    "@platformVersion": {
+        "placeholders": {
+            "platformVersion": {
+                "type": "String"
+            }
+        }
+    }
+}

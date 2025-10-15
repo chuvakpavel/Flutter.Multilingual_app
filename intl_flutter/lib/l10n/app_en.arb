@@ -1,0 +1,18 @@
+{
+    "title": "We are Igniscor!",
+    "description": "With the help of .NET MAUI and Flutter, we specialise in creating custom, innovative cross-platform software development solutions over the past 7 years. \n\nOur solutions are the result of the right team and verified processes. ",
+    "homePageTitle": "Home",
+    "settingsPageTitle": "Settings",
+    "chooseLanguageTitle": "🇺🇸 Choose language:",
+    "dateTitle": "📅 Date:",
+    "currencyTitle": "💰 Currency:",
+    "timeTitle": "🕒 Time:",
+    "platformVersion": "📱 Platform: {platformVersion}",
+    "@platformVersion": {
+        "placeholders": {
+            "platformVersion": {
+                "type": "String"
+            }
+        }
+    }
+}
